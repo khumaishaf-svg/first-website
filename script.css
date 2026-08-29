@@ -1,0 +1,24 @@
+body {
+    background: linear-gradient(to bottom right, lightblue, lightpink);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+    text-shadow: 1px 1px 2px #000;
+img {
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border-color: aquamarine;
+}
+p
+{
+    font-size: 18px;
+    color: #860d0d;
+}
+h2{
+    color:rgb(46, 13, 78)
+}
+h1 {
+    color: rgb(156, 55, 7);
+    font-size: 36px;
+}
+

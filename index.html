@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="script.css">
+<title>Fix My Mood 💗</title>
+</head>
+
+<body>
+<h1>✨ Fix My Mood ✨</h1>
+    <img src="image 2.jpeg" alt="small steps big dreams" width="300" height="200">
+<p><h2>How are you feeling today?</h2></p>
+<p>If you are feeling a little low;</p>
+<p>Select your mood and let us make your day a little better! 💕</p>
+
+<form>
+
+<label>
+<input type="radio" name="mood" value="lethargic">
+😔 Lethargic
+</label>
+<br><br>
+
+<label>
+<input type="radio" name="mood" value="stressed">
+😰 Stressed
+</label>
+<br><br>
+
+<label>
+<input type="radio" name="mood" value="procrastinating">
+😐 Procrastinating
+</label>
+<br><br>
+
+<label>
+<input type="radio" name="mood" value="over thinking">
+😵💭 Overthinking
+</label>
+<br><br>
+
+<label>
+<input type="radio" name="mood" value="self doubting">
+🥶 Self Doubting
+</label>
+<br><br>
+<label>
+<input type="radio" name="mood" value="tired">
+😴 Tired
+</label>
+<br><br>
+
+<button type="button" onclick="goToVideo()">
+🎬 Make My Day Better!
+</button>
+
+</form>
+
+<script>
+
+function goToVideo() 
+
+{let mood = document.querySelector('input[name="mood"]:checked');
+
+if(!mood) {
+alert("Please select your mood first!");
+return;
+} 
+
+let videos = {
+     "lethargic" : "https://youtu.be/kD3-DKkiVeA?si=_BPfOrY32xIsRVzs",
+        "stressed" : "https://youtu.be/o18I23HCQtE?si=pxa_MWPJAjp6tFiL",
+        "procrastinating" : "https://youtu.be/SJ2d1GVPHCc?si=2TT3NAIAJxyf4WIa",
+        "overthinking" : "https://youtu.be/Bzfv-dHsmoY?si=0QJwAH4MossjicyC",
+        "self doubting": "https://www.youtu.be/nW1QOurqquk?si=ELuB3B1jwnAaHKnF",
+        "tired" : "https://youtu.be/DmenYQ_MEEA?si=tZp4CYJIJ5M2TIUt" ,
+}
+window.open(videos[mood.value], "_blank");
+}        
+
+
+
+</script>
+</body>
+</html>
